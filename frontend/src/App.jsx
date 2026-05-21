@@ -143,6 +143,26 @@ function App() {
             <p className="mensaje neutro">No se encontraron recomendaciones para los síntomas seleccionados.</p>
           )}
 
+          {consultado && recomendaciones.length > 0 && (
+            <div className="recomendaciones-hero">
+              <div className="plant-character" aria-hidden="true">
+                <div className="speech-bubble">
+                  <p>Hola, soy tu planta guía 🌿<br />Te cuento las mejores recomendaciones.</p>
+                </div>
+                <img
+                  className="plant-image"
+                  src="/images/plant-happy.svg"
+                  alt="Planta feliz"
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <p className="recomendaciones-title">Recomendaciones</p>
+                <p className="recomendaciones-subtitle">Estas plantas pueden ayudarte según los síntomas seleccionados.</p>
+              </div>
+            </div>
+          )}
+
           <div className="recomendaciones-lista">
             {recomendaciones.map((recomendacion) => (
               <RecommendationCard key={recomendacion.planta} recomendacion={recomendacion} />
