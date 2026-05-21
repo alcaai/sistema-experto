@@ -151,7 +151,7 @@ function App() {
                 </div>
                 <img
                   className="plant-image"
-                  src="/images/plant-happy.svg"
+                  src="/images/planta.png"
                   alt="Planta feliz"
                   loading="lazy"
                 />
